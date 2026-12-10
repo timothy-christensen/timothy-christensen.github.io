@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f7fa">
-  <meta name="description" content="Projects and background of Timothy Christensen, with a focus on applied statistics and data analysis.">
-  <title>Timothy Christensen | Projects</title>
+  <meta name="description" content="Timothy Christensen — BYU Statistics student focused on data science, statistical modeling, R, and clear data storytelling.">
+  <title>Timothy Christensen | Data Science</title>
   <style>
     :root {
       color-scheme: light;
@@ -66,6 +66,15 @@
     .project ul { margin: 16px 0 0; padding-left: 20px; color: var(--muted); }
     .project li + li { margin-top: 6px; }
     .project-link { align-self: center; white-space: nowrap; }
+    .focus-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 22px; }
+    .focus-card { padding: 20px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+    .focus-card h3 { margin: 0 0 8px; color: var(--blue-dark); font-size: 1rem; }
+    .focus-card p { margin: 0; color: var(--muted); font-size: .94rem; }
+    .experience { margin-top: 72px; padding-top: 34px; border-top: 1px solid var(--line); }
+    .experience-card { margin-top: 20px; padding: 24px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+    .experience-card h3 { margin: 0; font-size: 1.15rem; }
+    .experience-card p, .experience-card ul { color: var(--muted); }
+    .experience-card p { margin: 4px 0 10px; }
     .about { margin-top: 72px; padding-top: 34px; border-top: 1px solid var(--line); }
     .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 36px; }
     .about p { color: var(--muted); }
@@ -83,6 +92,7 @@
       nav a { font-size: .84rem; }
       main { padding-top: 54px; }
       .project, .about-grid { grid-template-columns: 1fr; }
+      .focus-grid { grid-template-columns: 1fr; }
       .project-link { justify-self: start; }
       footer .wrap { flex-direction: column; }
     }
@@ -103,9 +113,9 @@
 
   <main class="wrap" id="home">
     <section class="hero" aria-labelledby="intro-title">
-      <div class="eyebrow">Applied statistics · Data analysis</div>
-      <h1 id="intro-title">Hi, I’m <span>Timothy Christensen.</span></h1>
-      <p class="intro">I use data and statistical reasoning to investigate practical questions. Explore my analysis of hiking ratings across U.S. national parks and my study of data-center cooling efficiency.</p>
+      <div class="eyebrow">Statistics · Data science · Applied analytics</div>
+      <h1 id="intro-title">I turn data into <span>clear evidence.</span></h1>
+      <p class="intro">I’m Timothy Christensen, a BYU Statistics student with a Data Science emphasis. I use R, statistical modeling, and visualization to explore real questions, explain what the evidence shows, and make analysis easier to understand.</p>
       <div class="actions">
         <a class="button" href="#projects">Explore featured projects</a>
         <a class="button secondary" href="#contact">Connect with me</a>
@@ -116,7 +126,7 @@
       <div class="section-head">
         <div class="eyebrow">Selected work</div>
         <h2 id="projects-title">Featured projects</h2>
-        <p class="section-note">Applied statistical analysis, modeling, and data visualization.</p>
+        <p class="section-note">Data science work using real datasets, statistical models, and clear visual reporting.</p>
       </div>
       <article class="project featured">
         <div>
@@ -128,13 +138,13 @@
             <li>Found that waterfall presence was a particularly influential factor in the model’s account of hike popularity.</li>
             <li>Compared raw park averages with model-adjusted estimates; the adjusted comparison highlighted Fort Pickens, while Kenai Fjords led on raw average ratings.</li>
           </ul>
-          <p style="margin-top:14px"><strong>Tools and methods:</strong> R, data cleaning, linear regression, estimated marginal means, and visualization.</p>
+          <p style="margin-top:14px"><strong>Data science skills:</strong> R, data cleaning, regression modeling, estimated marginal means, and visualization.</p>
         </div>
         <a class="button project-link" href="project_6.html">Read the featured project ↗</a>
       </article>
       <article class="project">
         <div>
-          <span class="tag">STAT 230 · Regression · Power analysis</span>
+          <span class="tag">Statistical modeling · Experiment design · Power analysis</span>
           <h3>Cooling the Cloud: Evaluating Direct-to-Chip Liquid Cooling</h3>
           <p>This project analyzes a controlled study of data-center cooling. A regression model was used to estimate the relationship between cooling protocol and power usage effectiveness (PUE), while accounting for ambient temperature, data volume, and coolant flow rate.</p>
           <ul>
@@ -142,9 +152,37 @@
             <li>Estimated a potential annual cost reduction of about $7.0 million in the scenario studied; the report gives a 95% confidence interval of roughly $6.36–$7.68 million.</li>
             <li>Used a power analysis to recommend 75 test windows for a follow-up validation study targeting a PUE difference of 0.02.</li>
           </ul>
-          <p style="margin-top:14px"><strong>Tools and methods:</strong> regression, statistical inference, diagnostic plots, and power analysis.</p>
+          <p style="margin-top:14px"><strong>Data science skills:</strong> R, regression, statistical inference, diagnostic plots, and power analysis.</p>
         </div>
         <a class="button project-link" href="Project_5.html">Read the project ↗</a>
+      </article>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="eyebrow">Data science toolkit</div>
+      <h2 id="experience-title">Analysis, code, and technical support</h2>
+      <div class="focus-grid">
+        <article class="focus-card">
+          <h3>Statistical analysis</h3>
+          <p>Exploratory data analysis, data visualization, experimental design, and statistical modeling.</p>
+        </article>
+        <article class="focus-card">
+          <h3>Tools and workflow</h3>
+          <p>R, Quarto, Positron, and LaTeX for reproducible analysis, clear reports, and technical documentation.</p>
+        </article>
+        <article class="focus-card">
+          <h3>Debugging and support</h3>
+          <p>R and Positron setup, code debugging, and Linux/Unix environment troubleshooting.</p>
+        </article>
+      </div>
+      <article class="experience-card">
+        <h3>STAT 230 Course Specialist &amp; R Support</h3>
+        <p>Brigham Young University · Fall 2026</p>
+        <ul>
+          <li>Used R and Quarto to analyze data, create statistical visualizations, and communicate findings.</li>
+          <li>Helped resolve code, setup, and environment issues for R and Positron, including on Linux.</li>
+          <li>Built familiarity with statistical modeling concepts and course materials.</li>
+        </ul>
       </article>
     </section>
 
@@ -152,16 +190,18 @@
       <div class="about-grid">
         <div>
           <div class="eyebrow">Background</div>
-          <h2 id="about-title">How I approach data</h2>
-          <p>My projects apply statistical methods to practical questions, from understanding the factors associated with hike ratings to estimating the effect of a cooling protocol. They include data cleaning, model interpretation, diagnostic checks, and clear visual reporting. The cooling study was completed in STAT 230.</p>
-          <p>The project’s savings figures are estimates from the study scenario, not claims of a deployed system or realized business results.</p>
+          <h2 id="about-title">A little beyond the data</h2>
+          <p>I’m studying Statistics with a Data Science emphasis at BYU, along with minors in French and History. I enjoy learning how to explain technical ideas clearly, whether I’m writing up an analysis or helping someone untangle an R setup problem.</p>
+          <p>Before focusing on statistics, I worked as a machine operator at Industrial Brush Corporation. That job taught me to care about precision, quality checks, and working through practical problems with a team. I speak English, French (C1), and intermediate Spanish.</p>
+          <p>My project results come from academic analyses and study scenarios; they are not claims of deployed systems or realized business outcomes.</p>
         </div>
         <ul class="skills" aria-label="Methods shown in this project">
           <li>Regression modeling</li>
-          <li>Interpreting treatment effects</li>
-          <li>Model assumption checks</li>
-          <li>Confidence intervals</li>
-          <li>Statistical power and sample-size planning</li>
+          <li>R and Quarto analysis</li>
+          <li>Exploratory data analysis</li>
+          <li>Data visualization</li>
+          <li>Regression and statistical modeling</li>
+          <li>Experimental design and power analysis</li>
         </ul>
       </div>
     </section>
@@ -172,12 +212,13 @@
       <div class="links">
         <a href="https://www.linkedin.com/in/timothy-christensen-59bb9a437" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         <a href="https://byu.joinhandshake.com/profiles/r2w8nd" target="_blank" rel="noopener noreferrer">Handshake ↗</a>
+        <a href="https://github.com/timothy-christensen" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="wrap"><span>© 2026 Timothy Christensen</span><span>Portfolio · Applied statistics and data analysis</span></div>
+    <div class="wrap"><span>© 2026 Timothy Christensen</span><span>Statistics · Data science · Applied analytics</span></div>
   </footer>
 </body>
 </html>
